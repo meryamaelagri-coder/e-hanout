@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "559605876888",
+    "project_id": "livraison-41d44",
+    "storage_bucket": "livraison-41d44.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:559605876888:android:ee08399c218d5332d368ed",
+        "android_client_info": {
+          "package_name": "com.harendra_prajapati_iphtech.rider_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5LC1owRvi9DU2-5INwIw5pbIbloL8GgY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:559605876888:android:0f7d929361f3ca28d368ed",
+        "android_client_info": {
+          "package_name": "com.harendra_prajapati_iphtech.seller_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5LC1owRvi9DU2-5INwIw5pbIbloL8GgY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:559605876888:android:e35063ac00d8090bd368ed",
+        "android_client_info": {
+          "package_name": "com.harendra_prajapati_iphtech.user_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5LC1owRvi9DU2-5INwIw5pbIbloL8GgY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
